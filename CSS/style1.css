@@ -1,0 +1,17 @@
+h1{
+    border-bottom: 2px solid #5B1FC4;
+}
+
+h2{
+    border: 2px solid #7026F2;
+}
+
+#datos{
+    border-top: 4px dotted #361275;
+    border-bottom: 4px dotted #361275;
+    background-color: #7628FF;
+}
+
+#contenido{
+    border: 2px dashed #361275
+}
